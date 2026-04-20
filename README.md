@@ -89,6 +89,6 @@ This analysis can help the Chandler Center:
 ---
 
 ## Author
-Your Name  
+Waseka Islam 
 CIS 530 Designing Decision Support Systems  
 Southern New Hampshire University
