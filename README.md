@@ -10,7 +10,7 @@ This project was completed as part of **CIS 530: Designing Decision Support Syst
 ## Full Code & Analysis
 The complete Python analysis, including all data processing and visualizations, can be found in the Jupyter Notebook below:
 
- [Final Project ](CIS530_Final_Project_Service_Learning_Data.ipynb)
+ [Final Project ](CIS530_Final_Project_Service_Learning_Data_Exploration.ipynb)
 
 *(This notebook includes all pandas and matplotlib code used in the analysis.)*
 
