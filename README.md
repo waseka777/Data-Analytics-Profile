@@ -14,6 +14,22 @@ More than 8 in 10 students who gave a rating agreed with each statement below.
 
 Percentages leave out "Did not participate / N/A" responses and invalid values.
 
+## Results by Question
+
+These charts count every response on the 1 to 5 scale. The first bar is "Did not participate / N/A", which is left out of the percentages above.
+
+### Did service learning enhance learning?
+
+![Q1 responses: N/A 99, strongly disagree 31, disagree 60, agree 199, strongly agree 220](q1_learning.png)
+
+### Are students more likely to volunteer?
+
+![Q2 responses: N/A 98, strongly disagree 25, disagree 67, agree 224, strongly agree 195](q2_volunteer.png)
+
+### Did social awareness increase?
+
+![Q5 responses: N/A 97, strongly disagree 18, disagree 49, agree 214, strongly agree 231](q5_social_awareness.png)
+
 ## Recommendations for the Chandler Center
 
 - Use the social awareness result, the strongest of the three, when promoting service-learning courses.
