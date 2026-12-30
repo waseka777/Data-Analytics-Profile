@@ -12,6 +12,8 @@ More than 8 in 10 students who gave a rating agreed with each statement below.
 | Enhanced learning (Q1) | **82%** | 510 |
 | More likely to volunteer (Q2) | **82%** | 511 |
 
+![Stacked bars showing how students rated social awareness, learning and volunteering, from strongly disagree to strongly agree](charts/rating_breakdown.svg)
+
 Percentages leave out "Did not participate / N/A" responses and invalid values.
 
 ## Recommendations for the Chandler Center
@@ -24,15 +26,7 @@ Percentages leave out "Did not participate / N/A" responses and invalid values.
 
 Responses were combined from seven semester files.
 
-| Semester | Responses |
-|---|---|
-| Fall 2022 | 194 |
-| Spring 2023 | 97 |
-| Fall 2023 | 90 |
-| Spring 2024 | 36 |
-| Fall 2024 | 96 |
-| Spring 2025 | 46 |
-| Fall 2025 | 56 |
+![Column chart of survey responses by semester: Fall 2022 194, Spring 2023 97, Fall 2023 90, Spring 2024 36, Fall 2024 96, Spring 2025 46, Fall 2025 56](charts/responses_by_semester.svg)
 
 Rating scale: 1 = Did not participate / N/A, 2 = Strongly disagree, 3 = Disagree, 4 = Agree, 5 = Strongly agree.
 
