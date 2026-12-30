@@ -1,94 +1,64 @@
-# Service-Learning Data Analysis (Chandler Center Project)
+# Service-Learning Survey Analysis
 
-## Project Overview
-This project analyzes student survey data from service-learning courses at Southern New Hampshire University. The goal of this analysis is to understand how service-learning experiences impact student learning and engagement.
-
-This project was completed as part of **CIS 530: Designing Decision Support Systems**.
-
----
-
-## Full Code & Analysis
-The complete Python analysis, including all data processing and visualizations, can be found in the Jupyter Notebook below:
-
- [Final Project ](CIS530_Final_Project_Service_Learning_Data_Exploration.ipynb)
-
-*(This notebook includes all pandas and matplotlib code used in the analysis.)*
-
----
-
-## Business Analytics Question
-What does the data suggest about the impact of service learning on student learning and engagement?
-
----
-
-## Dataset Description
-The dataset includes survey responses from students across multiple semesters.
-
-- Total responses: ~615  
-- Time period: Fall 2022 – Fall 2025  
-- Data type: Likert scale (1–5)
-
-### Likert Scale:
-- 1 = Did not participate / N/A  
-- 2 = Strongly Disagree  
-- 3 = Disagree  
-- 4 = Agree  
-- 5 = Strongly Agree  
-
----
-
-## Tools Used
-- Python  
-- pandas  
-- matplotlib  
-- Google Colab  
-
----
-
-## Analysis Steps
-1. Imported and combined survey data across semesters  
-2. Cleaned data (removed invalid values such as 0s)  
-3. Filtered and grouped data using pandas  
-4. Calculated summary statistics (counts and averages)  
-5. Created visualizations (bar charts, time-based trends)  
-
----
+Do students feel that service learning improves their education? This project analyzes 615 survey responses collected for the Chandler Center at Southern New Hampshire University, from Fall 2022 to Fall 2025, using Python, pandas and matplotlib.
 
 ## Key Findings
-- Most students reported that service learning improved their learning experience  
-- Students also reported increased awareness of social issues  
-- Some variation exists across semesters and departments  
 
----
+More than 8 in 10 students who gave a rating agreed with each statement below.
 
-## Example Visualizations
+| Survey topic | Agree or strongly agree | Valid ratings |
+|---|---|---|
+| Increased social awareness (Q5) | **87%** | 512 |
+| Enhanced learning (Q1) | **82%** | 510 |
+| More likely to volunteer (Q2) | **82%** | 511 |
 
-### Learning Impact
-![Learning Chart](insert_image_filename.png)
+Percentages leave out "Did not participate / N/A" responses and invalid values.
 
-### Social Awareness
-![Social Awareness Chart](insert_image_filename.png)
+## Recommendations for the Chandler Center
 
----
+- Use the social awareness result, the strongest of the three, when promoting service-learning courses.
+- Follow up on the 18% of raters who did not agree that service learning enhanced their learning.
+- Record "Did not participate / N/A" separately from the rating scale so it is not mistaken for a low score.
 
-## Conclusion
-The results suggest that service learning has a positive impact on both academic learning and student engagement.
+## Data
 
-This analysis can help the Chandler Center:
-- Promote service-learning courses  
-- Improve program design  
-- Communicate the value of service learning to students  
+Responses were combined from seven semester files.
 
----
+| Semester | Responses |
+|---|---|
+| Fall 2022 | 194 |
+| Spring 2023 | 97 |
+| Fall 2023 | 90 |
+| Spring 2024 | 36 |
+| Fall 2024 | 96 |
+| Spring 2025 | 46 |
+| Fall 2025 | 56 |
 
-## Future Improvements
-- Compare results across more departments  
-- Analyze trends over time in more detail  
-- Incorporate additional student outcome data (e.g., GPA, retention)  
+Rating scale: 1 = Did not participate / N/A, 2 = Strongly disagree, 3 = Disagree, 4 = Agree, 5 = Strongly agree.
 
----
+The raw survey files are not included in this repository.
+
+## Method
+
+1. Combined the seven semester files with pandas.
+2. Excluded 0s, which are not on the scale, and 1s, which mean "Did not participate / N/A".
+3. Calculated the share of remaining ratings that were 4 or 5.
+
+The code is in the [project notebook](CIS530_Final_Project_Service_Learning_Data_Exploration.ipynb).
+
+## Limitations
+
+- Results are self-reported and there is no comparison group, so they do not prove that service learning caused a change.
+- Some semesters have few responses, so differences between semesters should be read with caution.
+- Students who answered the survey may differ from those who did not.
+
+## Next Steps
+
+- Compare results across departments with enough responses.
+- Compare responses with outcomes such as GPA and retention.
 
 ## Author
-Waseka Islam 
-CIS 530 Designing Decision Support Systems  
-Southern New Hampshire University
+
+Waseka Islam
+
+Completed for CIS 530: Designing Decision Support Systems, Southern New Hampshire University.
